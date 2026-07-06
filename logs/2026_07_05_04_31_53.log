@@ -1,0 +1,18 @@
+[ 2026-07-05 04:31:53,879 ] INFO root : Application Started
+[ 2026-07-05 04:31:53,879 ] INFO root : Entered the data ingestion component.
+[ 2026-07-05 04:31:53,879 ] ERROR root : Exception occurred during data ingestion.
+[ 2026-07-05 04:31:53,879 ] ERROR root : Error occurred in python script [/Users/shisank_/Desktop/DeepLearning/ANN_RealWorld_Project/src/components/data_ingestion.py] at line number [23] with error message [Dataset not found at data/raw/employee_attrition.csv]
+Traceback (most recent call last):
+  File "/Users/shisank_/Desktop/DeepLearning/ANN_RealWorld_Project/src/components/data_ingestion.py", line 23, in load_data
+    raise FileNotFoundError(
+FileNotFoundError: Dataset not found at data/raw/employee_attrition.csv
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/shisank_/Desktop/DeepLearning/ANN_RealWorld_Project/main.py", line 18, in main
+    df = ingestion.load_data()
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shisank_/Desktop/DeepLearning/ANN_RealWorld_Project/src/components/data_ingestion.py", line 39, in load_data
+    raise CustomException(e, sys)
+src.exception.CustomException: Error occurred in python script [/Users/shisank_/Desktop/DeepLearning/ANN_RealWorld_Project/src/components/data_ingestion.py] at line number [23] with error message [Dataset not found at data/raw/employee_attrition.csv]

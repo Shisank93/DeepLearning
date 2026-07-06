@@ -1,0 +1,9 @@
+[ 2026-07-05 04:32:14,764 ] INFO root : Application Started
+[ 2026-07-05 04:32:14,764 ] INFO root : Entered the data ingestion component.
+[ 2026-07-05 04:32:14,764 ] INFO root : Reading the dataset.
+[ 2026-07-05 04:32:14,775 ] INFO root : Dataset loaded successfully with shape (1470, 35)
+[ 2026-07-05 04:32:14,775 ] INFO root : Starting Data Validation
+[ 2026-07-05 04:32:14,777 ] INFO root : Total Missing Values : 0
+[ 2026-07-05 04:32:14,780 ] INFO root : Duplicate Rows : 0
+[ 2026-07-05 04:32:14,780 ] INFO root : Data Validation Completed Successfully
+[ 2026-07-05 04:32:14,789 ] INFO root : Application Finished Successfully
